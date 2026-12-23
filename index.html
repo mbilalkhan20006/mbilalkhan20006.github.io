@@ -3,24 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>m.bilalkhan20006 — Muhammad Bilal Khan | GitHub Portfolio</title>
+  <title>m.bilalkhan20006 — Muhammad Bilal | GitHub &amp; LinkedIn Portfolio</title>
   <meta
     name="description"
-    content="Official profile and portfolio of m.bilalkhan20006 (Muhammad Bilal, GitHub: mbilalkhan20006) — BS Computer Science student at NUST Balochistan Campus, Quetta building tools in C++ and Python."
+    content="Official profile and portfolio of m.bilalkhan20006 (Muhammad Bilal — GitHub & LinkedIn: mbilalkhan20006), BS Computer Science student at NUST building tools in C++ and Python."
   />
-  <meta name="keywords" content="m.bilalkhan20006, mbilalkhan20006, Muhammad Bilal, Muhammad Bilal Khan, NUST Balochistan Campus, Quetta, C++, Python, GitHub" />
+  <meta name="keywords" content="m.bilalkhan20006, mbilalkhan20006, Muhammad Bilal, Muhammad Bilal Khan, NUST, C++, Python, GitHub, LinkedIn" />
   <meta name="author" content="Muhammad Bilal (m.bilalkhan20006)" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="mCnOGhFqAXSmtC-29xKr0bb4-cUkUP-TmirisEBn_8o" />
   <link rel="canonical" href="https://mbilalkhan20006.github.io/" />
   <link rel="me" href="https://github.com/mbilalkhan20006" />
+  <link rel="me" href="https://www.linkedin.com/in/mbilalkhan20006/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="m.bilalkhan20006 — Muhammad Bilal | GitHub Portfolio" />
+  <meta property="og:title" content="m.bilalkhan20006 — Muhammad Bilal | Portfolio" />
   <meta
     property="og:description"
-    content="BS Computer Science student at NUST Balochistan Campus, Quetta. Building desktop tools, C++ systems, and Python apps."
+    content="BS Computer Science student at NUST. Building desktop tools, C++ systems, and interactive Python applications."
   />
   <meta property="og:url" content="https://mbilalkhan20006.github.io/" />
   <meta property="profile:username" content="mbilalkhan20006" />
@@ -30,7 +31,7 @@
   <meta name="twitter:title" content="m.bilalkhan20006 — Muhammad Bilal" />
   <meta
     name="twitter:description"
-    content="Official GitHub portfolio of m.bilalkhan20006 (mbilalkhan20006) — BSCS @ NUST Balochistan Campus, Quetta."
+    content="Official GitHub & LinkedIn portfolio of m.bilalkhan20006 (mbilalkhan20006) — BSCS @ NUST."
   />
 
   <!-- Structured Data for Search Engines -->
@@ -42,16 +43,16 @@
     "alternateName": ["m.bilalkhan20006", "mbilalkhan20006", "Muhammad Bilal Khan"],
     "url": "https://mbilalkhan20006.github.io/",
     "sameAs": [
-      "https://github.com/mbilalkhan20006"
+      "https://github.com/mbilalkhan20006",
+      "https://www.linkedin.com/in/mbilalkhan20006/"
     ],
     "jobTitle": "BS Computer Science Student",
     "affiliation": {
       "@type": "CollegeOrUniversity",
-      "name": "National University of Sciences and Technology (NUST) — Balochistan Campus"
+      "name": "National University of Sciences and Technology (NUST)"
     },
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Quetta",
       "addressCountry": "PK"
     },
     "knowsAbout": ["C++", "Python", "Pygame", "Windows Win32 API", "HTML5", "Git"]
@@ -67,6 +68,7 @@
       --muted: #9aa5ce;
       --accent: #7aa2f7;
       --accent-2: #bb9af7;
+      --linkedin: #0a66c2;
       --green: #9ece6a;
     }
 
@@ -125,6 +127,13 @@
       margin: 0 auto 1.5rem;
     }
 
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
     .cta {
       display: inline-flex;
       align-items: center;
@@ -133,9 +142,14 @@
       color: #15161e;
       font-weight: 600;
       text-decoration: none;
-      padding: 0.65rem 1.35rem;
+      padding: 0.65rem 1.3rem;
       border-radius: 10px;
       transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .cta.linkedin {
+      background: var(--linkedin);
+      color: #fff;
     }
 
     .cta:hover {
@@ -228,15 +242,20 @@
 <body>
   <main class="container">
     <header>
-      <div class="handle">@m.bilalkhan20006 &middot; github.com/mbilalkhan20006</div>
+      <div class="handle">@m.bilalkhan20006 &middot; mbilalkhan20006</div>
       <h1>Muhammad Bilal</h1>
       <p class="subtitle">
-        BS Computer Science Student at <strong>NUST Balochistan Campus, Quetta</strong>.
+        BS Computer Science Student at <strong>National University of Sciences and Technology (NUST)</strong>.
         Building practical desktop tools, C++ systems, and interactive Python applications.
       </p>
-      <a class="cta" href="https://github.com/mbilalkhan20006" rel="me">
-        Visit GitHub Profile (@mbilalkhan20006) &rarr;
-      </a>
+      <div class="cta-row">
+        <a class="cta" href="https://github.com/mbilalkhan20006" rel="me">
+          GitHub (@mbilalkhan20006) &rarr;
+        </a>
+        <a class="cta linkedin" href="https://www.linkedin.com/in/mbilalkhan20006/" rel="me">
+          LinkedIn (in/mbilalkhan20006) &rarr;
+        </a>
+      </div>
       <div class="tags" aria-label="Technical skills">
         <span class="tag">C++</span>
         <span class="tag">Python</span>
@@ -259,7 +278,7 @@
         <a class="card" href="https://github.com/mbilalkhan20006/Cold-Chain-Vaccine-Depot">
           <h3>ColdNet v2.3 &mdash; Cold Chain Vaccine Depot</h3>
           <div class="meta">C++ &middot; HTML &middot; CS-110 FOCP</div>
-          <p>12-module vaccine logistics and cold-chain depot manager for Quetta and 5 BHUs with recursive packing and TSP route planning.</p>
+          <p>12-module vaccine logistics and cold-chain depot manager featuring dynamic memory, recursive packing, TSP route planning, and undo/audit stack.</p>
         </a>
 
         <a class="card" href="https://github.com/mbilalkhan20006/Flappy-Space">
@@ -269,9 +288,9 @@
         </a>
 
         <a class="card" href="https://github.com/mbilalkhan20006/KAREZ-26-600757">
-          <h3>KAREZ-26: Water for the Quetta Valley</h3>
+          <h3>KAREZ-26 &mdash; Water Distribution Simulation</h3>
           <div class="meta">C++ &middot; HTML &middot; CS-110 FOCP</div>
-          <p>Quetta Karez water distribution simulation with structured run logs and printable HTML reports.</p>
+          <p>C++ water channel distribution simulation with structured execution logs and printable HTML analytical reports.</p>
         </a>
 
         <a class="card" href="https://github.com/mbilalkhan20006/Semester-1-CPP-Mini-Projects">
@@ -285,7 +304,8 @@
     <footer>
       <p>
         Handle: <strong>m.bilalkhan20006</strong> &middot;
-        GitHub: <a href="https://github.com/mbilalkhan20006">github.com/mbilalkhan20006</a>
+        GitHub: <a href="https://github.com/mbilalkhan20006">github.com/mbilalkhan20006</a> &middot;
+        LinkedIn: <a href="https://www.linkedin.com/in/mbilalkhan20006/">linkedin.com/in/mbilalkhan20006</a>
       </p>
     </footer>
   </main>
