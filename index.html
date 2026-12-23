@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>m.bilalkhan20006 — Muhammad Bilal Khan | GitHub Portfolio</title>
+  <meta
+    name="description"
+    content="Official profile and portfolio of m.bilalkhan20006 (Muhammad Bilal, GitHub: mbilalkhan20006) — BS Computer Science student at NUST Balochistan Campus, Quetta building tools in C++ and Python."
+  />
+  <meta name="keywords" content="m.bilalkhan20006, mbilalkhan20006, Muhammad Bilal, Muhammad Bilal Khan, NUST Balochistan Campus, Quetta, C++, Python, GitHub" />
+  <meta name="author" content="Muhammad Bilal (m.bilalkhan20006)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mbilalkhan20006.github.io/" />
+  <link rel="me" href="https://github.com/mbilalkhan20006" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="m.bilalkhan20006 — Muhammad Bilal | GitHub Portfolio" />
+  <meta
+    property="og:description"
+    content="BS Computer Science student at NUST Balochistan Campus, Quetta. Building desktop tools, C++ systems, and Python apps."
+  />
+  <meta property="og:url" content="https://mbilalkhan20006.github.io/" />
+  <meta property="profile:username" content="mbilalkhan20006" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="m.bilalkhan20006 — Muhammad Bilal" />
+  <meta
+    name="twitter:description"
+    content="Official GitHub portfolio of m.bilalkhan20006 (mbilalkhan20006) — BSCS @ NUST Balochistan Campus, Quetta."
+  />
+
+  <!-- Structured Data for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Bilal",
+    "alternateName": ["m.bilalkhan20006", "mbilalkhan20006", "Muhammad Bilal Khan"],
+    "url": "https://mbilalkhan20006.github.io/",
+    "sameAs": [
+      "https://github.com/mbilalkhan20006"
+    ],
+    "jobTitle": "BS Computer Science Student",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "National University of Sciences and Technology (NUST) — Balochistan Campus"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Quetta",
+      "addressCountry": "PK"
+    },
+    "knowsAbout": ["C++", "Python", "Pygame", "Windows Win32 API", "HTML5", "Git"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #1a1b26;
+      --surface: #24283b;
+      --border: #3b4261;
+      --text: #c0caf5;
+      --muted: #9aa5ce;
+      --accent: #7aa2f7;
+      --accent-2: #bb9af7;
+      --green: #9ece6a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #1f2335 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 2.5rem 1.5rem 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 2rem;
+    }
+
+    .handle {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9rem;
+      color: var(--green);
+      background: rgba(158, 206, 106, 0.1);
+      border: 1px solid rgba(158, 206, 106, 0.3);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #15161e;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.65rem 1.35rem;
+      border-radius: 10px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+    }
+
+    .tag {
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: rgba(122, 162, 247, 0.12);
+      border: 1px solid rgba(122, 162, 247, 0.25);
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: #fff;
+      margin: 2rem 0 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+
+    .card .meta {
+      font-size: 0.8rem;
+      color: var(--accent-2);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="handle">@m.bilalkhan20006 &middot; github.com/mbilalkhan20006</div>
+      <h1>Muhammad Bilal</h1>
+      <p class="subtitle">
+        BS Computer Science Student at <strong>NUST Balochistan Campus, Quetta</strong>.
+        Building practical desktop tools, C++ systems, and interactive Python applications.
+      </p>
+      <a class="cta" href="https://github.com/mbilalkhan20006" rel="me">
+        Visit GitHub Profile (@mbilalkhan20006) &rarr;
+      </a>
+      <div class="tags" aria-label="Technical skills">
+        <span class="tag">C++</span>
+        <span class="tag">Python</span>
+        <span class="tag">Pygame-CE</span>
+        <span class="tag">Windows Win32 API</span>
+        <span class="tag">HTML5</span>
+        <span class="tag">Git</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured &amp; Academic Projects</h2>
+      <div class="grid">
+        <a class="card" href="https://github.com/mbilalkhan20006/TypeFix">
+          <h3>TypeFix</h3>
+          <div class="meta">Python &middot; Win32 API &middot; SymSpell &middot; LanguageTool</div>
+          <p>Lightweight Windows system tray utility for live spelling auto-correction and full-sentence grammar fixes via global hotkeys.</p>
+        </a>
+
+        <a class="card" href="https://github.com/mbilalkhan20006/Cold-Chain-Vaccine-Depot">
+          <h3>ColdNet v2.3 &mdash; Cold Chain Vaccine Depot</h3>
+          <div class="meta">C++ &middot; HTML &middot; CS-110 FOCP</div>
+          <p>12-module vaccine logistics and cold-chain depot manager for Quetta and 5 BHUs with recursive packing and TSP route planning.</p>
+        </a>
+
+        <a class="card" href="https://github.com/mbilalkhan20006/Flappy-Space">
+          <h3>Flappy Space</h3>
+          <div class="meta">Python &middot; Pygame-CE &middot; CS-117 ICT</div>
+          <p>Modular space arcade game featuring fixed-timestep 120 Hz physics, procedural pixel art &amp; audio, and 18 automated unit tests.</p>
+        </a>
+
+        <a class="card" href="https://github.com/mbilalkhan20006/KAREZ-26-600757">
+          <h3>KAREZ-26: Water for the Quetta Valley</h3>
+          <div class="meta">C++ &middot; HTML &middot; CS-110 FOCP</div>
+          <p>Quetta Karez water distribution simulation with structured run logs and printable HTML reports.</p>
+        </a>
+
+        <a class="card" href="https://github.com/mbilalkhan20006/Semester-1-CPP-Mini-Projects">
+          <h3>C++ Console Mini-Projects</h3>
+          <div class="meta">C++ &middot; Practice</div>
+          <p>Standalone console applications built during Semester 1, including a Banking System and Number Guessing Game.</p>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Handle: <strong>m.bilalkhan20006</strong> &middot;
+        GitHub: <a href="https://github.com/mbilalkhan20006">github.com/mbilalkhan20006</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
